@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>closet by katti | Catálogo Oficial</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="marca-grupo">
+      <div class="logo-k" aria-hidden="true">K</div>
+      <div class="marca-texto">
+        <span class="nombre-marca">closet by katti</span>
+        <a
+          href="https://www.instagram.com/katisoler_/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="ig-link"
+        >
+          @katisoler_
+        </a>
+      </div>
+    </div>
+
+    <button id="btn-abrir-carrito" class="btn-carrito">
+      Carrito (<span id="contador-carrito">0</span>)
+    </button>
+  </header>
+
+  <section class="hero">
+    <p class="hero-tag">NUEVA SELECCIÓN</p>
+    <h1>closet by katti</h1>
+    <p class="hero-sub">
+      Explorá los productos, revisá la tabla de talles y enviá tu pedido directo por WhatsApp.
+    </p>
+  </section>
+
+  <main class="contenedor">
+    <section id="lista-productos" class="grid-productos"></section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>closet by katti</strong></p>
+    <p>
+      Instagram:
+      <a href="https://www.instagram.com/katisoler_/" target="_blank" rel="noopener noreferrer">
+        @katisoler_
+      </a>
+    </p>
+    <p>WhatsApp: +54 11 3204-5958</p>
+  </footer>
+
+  <!-- Modal de especificaciones -->
+  <div id="modal-specs" class="modal oculto">
+    <div class="modal-contenido">
+      <button id="cerrar-specs" class="btn-cerrar" aria-label="Cerrar">&times;</button>
+      <img id="spec-img" src="" alt="" />
+      <div id="spec-galeria" class="galeria-miniaturas"></div>
+      <h2 id="spec-nombre"></h2>
+      <p id="spec-precio" class="precio"></p>
+      <p id="spec-descripcion" class="descripcion"></p>
+      <ul id="spec-lista"></ul>
+      <div id="spec-variantes"></div>
+      <button id="spec-agregar" class="btn-primario">Agregar al carrito</button>
+    </div>
+  </div>
+
+  <!-- Panel lateral del carrito -->
+  <aside id="panel-carrito" class="carrito-panel oculto">
+    <div class="carrito-header">
+      <h2>Tu Pedido</h2>
+      <button id="cerrar-carrito" class="btn-cerrar" aria-label="Cerrar carrito">&times;</button>
+    </div>
+
+    <div id="items-carrito" class="carrito-items"></div>
+
+    <div class="carrito-footer">
+      <input type="text" id="cliente-nombre" placeholder="Tu nombre" required />
+      <input type="text" id="cliente-nota" placeholder="Notas o dirección (opcional)" />
+      <p class="total">Total: <span id="total-carrito">$0</span></p>
+      <button id="btn-whatsapp" class="btn-whatsapp">
+        Enviar pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

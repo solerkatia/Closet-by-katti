@@ -1,0 +1,766 @@
+const TELEFONO_WHATSAPP = "5491132045958";
+
+const productos = [
+  {
+    id: 1,
+    nombre: "Remeras Compresoras",
+    categoria: "Remeras",
+    precio: 18000,
+    imagenes: [
+      "assets/remera-compresora-1.jpg",
+      "assets/remera-compresora-2.jpg"
+    ],
+    tablaTalles: "assets/tabla-remeras-compresoras.jpg",
+    descripcion: "Remera compresora de calce ajustado ideal para entrenar o armar looks urbanos.",
+    colores: ["Blanco", "Negro", "Azul Oscuro", "Gris Melange", "Bordo", "Beige"],
+    talles: ["1", "2"],
+    especificaciones: [
+      "Material: Algodón con lycra",
+      "Calce: Compresor",
+      "Talles disponibles: 1 y 2"
+    ]
+  },
+  {
+    id: 2,
+    nombre: "Set de Compresión Suplex Remera + Short",
+    categoria: "Sets",
+    precio: 39000,
+    imagenes: [
+      "assets/set-compresion-suplex-1.jpg",
+      "assets/set-compresion-suplex-2.jpg"
+    ],
+    tablaTalles: "assets/tabla-set-compresion-suplex.jpg",
+    descripcion: "Conjunto de remera y short en suplex de compresión cómoda y flexible.",
+    colores: ["Rojo", "Negro", "Lila", "Rosa Claro", "Marrón", "Amarillo Claro", "Celeste", "Azul"],
+    talles: ["S/M", "L/XL"],
+    especificaciones: [
+      "Incluye: Remera + Short",
+      "Material: 75% Nylon, 25% Spandex",
+      "Talles disponibles: S/M y L/XL"
+    ]
+  },
+  {
+    id: 3,
+    nombre: "Set DUPE DFYNE Top + Short",
+    categoria: "Sets",
+    precio: 45000,
+    imagenes: [
+      "assets/set-dupe-dfyne-1.jpg",
+      "assets/set-dupe-dfyne-2.jpg"
+    ],
+    tablaTalles: "assets/tabla-set-dupe-dfyne.jpg",
+    descripcion: "Conjunto deportivo estilo DFYNE con top y short de excelente sujeción y diseño.",
+    colores: ["Azul", "Negro", "Gris", "Verde Manzana", "Violeta", "Marrón Claro"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Incluye: Top + Short",
+      "Estilo: Dupe DFYNE",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 4,
+    nombre: "Set PRINT Top + Short",
+    categoria: "Sets",
+    precio: 45000,
+    imagenes: [
+      "assets/set-print-1.jpg",
+      "assets/set-print-2.jpg"
+    ],
+    tablaTalles: "assets/tabla-set-print.jpg",
+    descripcion: "Conjunto estampado de top y short con un calce súper favorecedor.",
+    colores: ["Blanco", "Rosa", "Chocolate", "Gris Oscuro", "Azul Oscuro"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Incluye: Top + Short",
+      "Diseño: Print",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 5,
+    nombre: "Catsuit Suplex sin Frunce",
+    categoria: "Catsuits",
+    precio: 27000,
+    imagenes: [
+      "assets/catsuit-suplex-sin-frunce-1.jpg",
+      "assets/catsuit-suplex-sin-frunce-2.jpg"
+    ],
+    tablaTalles: "assets/tabla-catsuit-suplex-sin-frunce.jpg",
+    descripcion: "Catsuit en suplex liso sin frunce, de línea limpia y adaptable al cuerpo.",
+    colores: ["Celeste", "Azul", "Petróleo", "Negro", "Gris", "Rosa", "Violeta"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Tela: Suplex",
+      "Detalle: Sin frunce",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 6,
+    nombre: "Catsuit Acanalado con Frunce",
+    categoria: "Catsuits",
+    precio: 27000,
+    imagenes: [
+      "assets/catsuit-acanalado-con-frunce-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-catsuit-acanalado.jpg",
+    descripcion: "Catsuit de textura acanalada con detalle de frunce para realzar la silueta.",
+    colores: ["Negro con Blanco"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Textura: Acanalada",
+      "Detalle: Con frunce",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 7,
+    nombre: "Short Batik con Push Up",
+    categoria: "Shorts",
+    precio: 18000,
+    imagenes: [
+      "assets/short-batik-push-up-1.jpg",
+      "assets/short-batik-push-up-2.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-batik.jpg",
+    descripcion: "Short estampado batik con efecto push up para entrenar o usar a diario.",
+    colores: [
+      "Celeste con Azul",
+      "Verde con Negro",
+      "Negro con Blanco",
+      "Gris con Negro",
+      "Rosa con Fucsia",
+      "Violeta con Negro"
+    ],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Estampa: Batik",
+      "Efecto: Con push up",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 8,
+    nombre: "Short Corazón Morley (sin push up)",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-corazon-morley-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-corazon-morley.jpg",
+    descripcion: "Short en tela morley con corte corazón y calce cómodo sin push up.",
+    colores: ["Chocolate", "Petróleo", "Borgoña", "Negro"],
+    talles: ["1", "2", "3", "4"],
+    especificaciones: [
+      "Tela: Morley",
+      "Corte: Corazón (sin push up)",
+      "Talles disponibles: 1, 2, 3 y 4"
+    ]
+  },
+  {
+    id: 9,
+    nombre: "Short Cintura Cruzada Vivo (sin push up)",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-cintura-cruzada-vivo-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-cintura-cruzada-vivo.jpg",
+    descripcion: "Short con cintura cruzada y detalle de vivo, sin push up.",
+    colores: [
+      "Celeste",
+      "Azul",
+      "Petróleo",
+      "Negro",
+      "Gris",
+      "Rosa",
+      "Violeta",
+      "Chocolate",
+      "Marrón Claro"
+    ],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Diseño: Cintura cruzada con vivo",
+      "Efecto: Sin push up",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 10,
+    nombre: "Short Acanalada sin Push Up",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-acanalada-sin-push-up-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-acanalada.jpg",
+    descripcion: "Short de tejido acanalado suave y elástico, sin push up.",
+    colores: ["Verde Oscuro", "Gris", "Negro", "Petróleo", "Lila", "Rosa"],
+    talles: ["S/M", "M/L"],
+    especificaciones: [
+      "Textura: Acanalada",
+      "Efecto: Sin push up",
+      "Talles disponibles: S/M y M/L"
+    ]
+  },
+  {
+    id: 11,
+    nombre: "Short Seamless Push Up",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-seamless-push-up-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-seamless.jpg",
+    descripcion: "Short seamless sin costuras marcadas y con efecto push up.",
+    colores: ["Azul", "Petróleo", "Negro", "Gris", "Lila", "Chocolate", "Verde Manzana"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Confección: Seamless",
+      "Efecto: Push up",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 12,
+    nombre: "Short Negro Push Up Morley",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-negro-push-up-morley-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-negro-push-up-morley.jpg",
+    descripcion: "Short negro en morley con efecto push up, un infaltable del placard.",
+    colores: ["Negro"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Tela: Morley",
+      "Efecto: Push up",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 13,
+    nombre: "Short Negro Cintura Cruzada",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-negro-cintura-cruzada-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-negro-cintura-cruzada.jpg",
+    descripcion: "Short negro clásico con cintura cruzada para mayor comodidad y ajuste.",
+    colores: ["Negro"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Color: Negro",
+      "Detalle: Cintura cruzada",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 14,
+    nombre: "Short Líneas con Push Up",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-lineas-push-up-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-lineas.jpg",
+    descripcion: "Short negro con detalle de líneas y efecto push up.",
+    colores: ["Negro"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Detalle: Líneas",
+      "Efecto: Con push up",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 15,
+    nombre: "Short con Vivis sin Push Up",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-vivis-sin-push-up-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-vivis.jpg",
+    descripcion: "Short con detalle de vivis contrastantes y calce sin push up.",
+    colores: ["Rosa Oscuro", "Negro", "Rojo", "Azul Oscuro", "Rosa Claro", "Azul", "Gris"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Detalle: Vivis",
+      "Efecto: Sin push up",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 16,
+    nombre: "Short Suplex sin Push Up",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-suplex-sin-push-up-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-suplex-sin-push-up.jpg",
+    descripcion: "Short en suplex de gran adaptabilidad y comodidad, sin push up.",
+    colores: [
+      "Petróleo",
+      "Celeste",
+      "Lila",
+      "Rojo",
+      "Chocolate",
+      "Negro",
+      "Azul Oscuro",
+      "Gris Oscuro"
+    ],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Tela: Suplex",
+      "Efecto: Sin push up",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 17,
+    nombre: "Short Suplex Corte Corazón",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-suplex-corte-corazon-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-suplex-corazon.jpg",
+    descripcion: "Short en suplex con corte corazón para un entalle distinto y femenino.",
+    colores: ["Blanco", "Azul Oscuro"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Tela: Suplex",
+      "Corte: Corazón",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 18,
+    nombre: "Short Suplex sin Frunce",
+    categoria: "Shorts",
+    precio: 19000,
+    imagenes: [
+      "assets/short-suplex-sin-frunce-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-suplex-sin-frunce.jpg",
+    descripcion: "Short en suplex clásico sin frunce, ideal para movimiento libre.",
+    colores: ["Violeta", "Rojo", "Negro", "Azul", "Celeste", "Verde"],
+    talles: ["S", "M", "L", "L/XL"],
+    especificaciones: [
+      "Tela: Suplex",
+      "Detalle: Sin frunce",
+      "Talles disponibles: S, M, L y L/XL"
+    ]
+  },
+  {
+    id: 19,
+    nombre: "Short con Calza Corta Suplex",
+    categoria: "Shorts",
+    precio: 20000,
+    imagenes: [
+      "assets/short-calza-corta-suplex-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-short-calza-corta.jpg",
+    descripcion: "Short con calza corta integrada en suplex para mayor seguridad al moverte.",
+    colores: ["Blanco", "Azul Oscuro", "Violeta", "Negro", "Chocolate"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Tela: Suplex",
+      "Incluye: Calza corta integrada",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 20,
+    nombre: "Biker Suplex sin Frunce",
+    categoria: "Bikers",
+    precio: 22000,
+    imagenes: [
+      "assets/biker-suplex-sin-frunce-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-biker-suplex.jpg",
+    descripcion: "Biker en suplex sin frunce, versátil para entrenar o combinar con remeras oversize.",
+    colores: ["Gris", "Violeta", "Verde", "Negro", "Crema"],
+    talles: ["S", "M", "L"],
+    especificaciones: [
+      "Prenda: Biker",
+      "Tela: Suplex sin frunce",
+      "Talles disponibles: S, M y L"
+    ]
+  },
+  {
+    id: 21,
+    nombre: "Capri Suplex Alo",
+    categoria: "Capris",
+    precio: 27000,
+    imagenes: [
+      "assets/capri-suplex-alo-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-capri-suplex-alo.jpg",
+    descripcion: "Calza capri en suplex estilo Alo, cómoda y estilizada para el día a día.",
+    colores: ["Azul Marino", "Gris Oscuro", "Celeste", "Rosado", "Marrón Claro", "Verde Claro"],
+    talles: ["S/M", "L/XL"],
+    especificaciones: [
+      "Largo: Capri",
+      "Tela: Suplex estilo Alo",
+      "Talles disponibles: S/M y L/XL"
+    ]
+  },
+  {
+    id: 22,
+    nombre: "Pollera Short Suplex Tableada",
+    categoria: "Polleras Short",
+    precio: 28000,
+    imagenes: [
+      "assets/pollera-short-tableada-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-pollera-short-tableada.jpg",
+    descripcion: "Pollera short tableada en suplex, fresca y con short interior para mayor comodidad.",
+    colores: ["Azul", "Blanco"],
+    talles: ["XS", "S", "M", "L", "XL"],
+    especificaciones: [
+      "Diseño: Tableada con short interno",
+      "Tela: Suplex",
+      "Talles disponibles: desde XS hasta XL"
+    ]
+  },
+  {
+    id: 23,
+    nombre: "Pollera Short Suplex",
+    categoria: "Polleras Short",
+    precio: 24000,
+    imagenes: [
+      "assets/pollera-short-suplex-1.jpg"
+    ],
+    tablaTalles: "assets/tabla-pollera-short-suplex.jpg",
+    descripcion: "Pollera short en suplex con calce práctico y femenino.",
+    colores: ["Negro", "Rojo", "Azul Petróleo", "Gris Oscuro", "Rosa"],
+    talles: ["S/M", "L/XL"],
+    especificaciones: [
+      "Prenda: Pollera short",
+      "Tela: Suplex",
+      "Talles disponibles: S/M y L/XL"
+    ]
+  }
+];
+
+let carrito = [];
+
+const contenedorProductos = document.getElementById("lista-productos");
+const contadorCarrito = document.getElementById("contador-carrito");
+const itemsCarrito = document.getElementById("items-carrito");
+const totalCarrito = document.getElementById("total-carrito");
+const panelCarrito = document.getElementById("panel-carrito");
+const modalSpecs = document.getElementById("modal-specs");
+
+function buscarProductoPorId(id) {
+  for (let i = 0; i < productos.length; i++) {
+    if (productos[i].id === id) {
+      return productos[i];
+    }
+  }
+  return null;
+}
+
+function toggleTablaTalles(id) {
+  const panel = document.getElementById(`tabla-talles-${id}`);
+  const icono = document.getElementById(`icono-talles-${id}`);
+  if (!panel) return;
+
+  const estaOculto = panel.classList.contains("oculto");
+  if (estaOculto) {
+    panel.classList.remove("oculto");
+    if (icono) icono.textContent = "▲";
+  } else {
+    panel.classList.add("oculto");
+    if (icono) icono.textContent = "▼";
+  }
+}
+
+function cambiarFotoCard(id, direccion) {
+  const prod = buscarProductoPorId(id);
+  if (!prod || prod.imagenes.length <= 1) return;
+
+  const imgEl = document.getElementById(`card-img-${id}`);
+  const contadorEl = document.getElementById(`card-count-${id}`);
+  let indiceActual = parseInt(imgEl.dataset.index || "0", 10);
+
+  indiceActual = (indiceActual + direccion + prod.imagenes.length) % prod.imagenes.length;
+  imgEl.src = prod.imagenes[indiceActual];
+  imgEl.dataset.index = indiceActual;
+
+  if (contadorEl) {
+    contadorEl.textContent = `${indiceActual + 1}/${prod.imagenes.length}`;
+  }
+}
+
+function mostrarProductos() {
+  contenedorProductos.innerHTML = "";
+
+  for (let i = 0; i < productos.length; i++) {
+    const prod = productos[i];
+    const fotoPrincipal = prod.imagenes[0];
+    const tieneVarias = prod.imagenes.length > 1;
+
+    const controlesGaleria = tieneVarias
+      ? `
+        <button type="button" class="btn-foto-nav btn-foto-prev" onclick="cambiarFotoCard(${prod.id}, -1)" aria-label="Foto anterior">&#10094;</button>
+        <button type="button" class="btn-foto-nav btn-foto-next" onclick="cambiarFotoCard(${prod.id}, 1)" aria-label="Foto siguiente">&#10095;</button>
+        <span id="card-count-${prod.id}" class="indicador-fotos">1/${prod.imagenes.length}</span>
+      `
+      : "";
+
+    const bloqueTablaTalles = prod.tablaTalles
+      ? `
+        <div class="tabla-talles-box">
+          <button
+            type="button"
+            class="btn-tabla-talles"
+            onclick="toggleTablaTalles(${prod.id})"
+            aria-controls="tabla-talles-${prod.id}"
+          >
+            <span>Tabla de talles</span>
+            <span id="icono-talles-${prod.id}">▼</span>
+          </button>
+          <div id="tabla-talles-${prod.id}" class="tabla-talles-contenido oculto">
+            <img src="${prod.tablaTalles}" alt="Tabla de talles - ${prod.nombre}" />
+          </div>
+        </div>
+      `
+      : "";
+
+    const card = document.createElement("article");
+    card.className = "card";
+    card.innerHTML = `
+      <div>
+        <div class="card-media">
+          <img
+            id="card-img-${prod.id}"
+            data-index="0"
+            src="${fotoPrincipal}"
+            alt="${prod.nombre}"
+            onclick="verEspecificaciones(${prod.id})"
+          />
+          ${controlesGaleria}
+        </div>
+        <h3>${prod.nombre}</h3>
+        <p class="precio">$${prod.precio.toLocaleString("es-AR")}</p>
+        ${bloqueTablaTalles}
+      </div>
+      <div class="card-acciones">
+        <button class="btn-secundario" onclick="verEspecificaciones(${prod.id})">Ver más</button>
+        <button class="btn-primario" onclick="agregarAlCarrito(${prod.id})">Agregar</button>
+      </div>
+    `;
+    contenedorProductos.appendChild(card);
+  }
+}
+
+function verEspecificaciones(id) {
+  const productoEncontrado = buscarProductoPorId(id);
+  if (!productoEncontrado) return;
+
+  const imgPrincipal = document.getElementById("spec-img");
+  const galeria = document.getElementById("spec-galeria");
+
+  imgPrincipal.src = productoEncontrado.imagenes[0];
+  imgPrincipal.alt = productoEncontrado.nombre;
+
+  galeria.innerHTML = "";
+  if (productoEncontrado.imagenes.length > 1) {
+    for (let i = 0; i < productoEncontrado.imagenes.length; i++) {
+      const ruta = productoEncontrado.imagenes[i];
+      const thumb = document.createElement("img");
+      thumb.src = ruta;
+      thumb.alt = `${productoEncontrado.nombre} foto ${i + 1}`;
+      if (i === 0) thumb.classList.add("activa");
+
+      thumb.onclick = function () {
+        imgPrincipal.src = ruta;
+        const todas = galeria.querySelectorAll("img");
+        for (let j = 0; j < todas.length; j++) {
+          todas[j].classList.remove("activa");
+        }
+        thumb.classList.add("activa");
+      };
+
+      galeria.appendChild(thumb);
+    }
+  }
+
+  document.getElementById("spec-nombre").textContent = productoEncontrado.nombre;
+  document.getElementById("spec-precio").textContent = `$${productoEncontrado.precio.toLocaleString("es-AR")}`;
+  document.getElementById("spec-descripcion").textContent = productoEncontrado.descripcion;
+
+  const lista = document.getElementById("spec-lista");
+  lista.innerHTML = "";
+
+  for (let i = 0; i < productoEncontrado.especificaciones.length; i++) {
+    const li = document.createElement("li");
+    li.textContent = productoEncontrado.especificaciones[i];
+    lista.appendChild(li);
+  }
+
+  const liColores = document.createElement("li");
+  liColores.innerHTML = `<strong>Colores disponibles:</strong> ${productoEncontrado.colores.join(", ")}`;
+  lista.appendChild(liColores);
+
+  const liTalles = document.createElement("li");
+  liTalles.innerHTML = `<strong>Talles disponibles:</strong> ${productoEncontrado.talles.join(", ")}`;
+  lista.appendChild(liTalles);
+
+  const selectorExtra = document.getElementById("spec-variantes");
+  let opcionesColor = "";
+  for (let i = 0; i < productoEncontrado.colores.length; i++) {
+    const c = productoEncontrado.colores[i];
+    opcionesColor += `<option value="${c}">${c}</option>`;
+  }
+
+  let opcionesTalle = "";
+  for (let i = 0; i < productoEncontrado.talles.length; i++) {
+    const t = productoEncontrado.talles[i];
+    opcionesTalle += `<option value="${t}">${t}</option>`;
+  }
+
+  selectorExtra.innerHTML = `
+    <label for="spec-color" class="variant-label">Color:</label>
+    <select id="spec-color" class="variant-select">
+      ${opcionesColor}
+    </select>
+    <label for="spec-talle" class="variant-label">Talle:</label>
+    <select id="spec-talle" class="variant-select">
+      ${opcionesTalle}
+    </select>
+  `;
+
+  document.getElementById("spec-agregar").onclick = function () {
+    const colorElegido = document.getElementById("spec-color").value;
+    const talleElegido = document.getElementById("spec-talle").value;
+    agregarAlCarrito(productoEncontrado.id, colorElegido, talleElegido);
+    modalSpecs.classList.add("oculto");
+  };
+
+  modalSpecs.classList.remove("oculto");
+}
+
+function agregarAlCarrito(id, colorSeleccionado, talleSeleccionado) {
+  const prod = buscarProductoPorId(id);
+  if (!prod) return;
+
+  const color = colorSeleccionado || prod.colores[0] || "A consultar";
+  const talle = talleSeleccionado || prod.talles[0] || "A consultar";
+  const claveVariante = `${prod.id}__${color}__${talle}`;
+
+  let existe = false;
+  for (let i = 0; i < carrito.length; i++) {
+    if (carrito[i].claveVariante === claveVariante) {
+      carrito[i].cantidad += 1;
+      existe = true;
+      break;
+    }
+  }
+
+  if (!existe) {
+    carrito.push({
+      claveVariante: claveVariante,
+      id: prod.id,
+      nombre: prod.nombre,
+      precio: prod.precio,
+      color: color,
+      talle: talle,
+      cantidad: 1
+    });
+  }
+
+  actualizarCarrito();
+}
+
+function cambiarCantidad(claveVariante, delta) {
+  for (let i = 0; i < carrito.length; i++) {
+    if (carrito[i].claveVariante === claveVariante) {
+      carrito[i].cantidad += delta;
+      if (carrito[i].cantidad <= 0) {
+        carrito.splice(i, 1);
+      }
+      break;
+    }
+  }
+  actualizarCarrito();
+}
+
+function actualizarCarrito() {
+  itemsCarrito.innerHTML = "";
+  let totalUnidades = 0;
+  let totalPrecio = 0;
+
+  for (let i = 0; i < carrito.length; i++) {
+    const item = carrito[i];
+    totalUnidades += item.cantidad;
+    totalPrecio += item.precio * item.cantidad;
+
+    const div = document.createElement("div");
+    div.className = "item-carrito";
+    div.innerHTML = `
+      <div>
+        <strong>${item.nombre}</strong>
+        <div class="item-variante">Color: ${item.color} | Talle: ${item.talle}</div>
+        <p>$${(item.precio * item.cantidad).toLocaleString("es-AR")}</p>
+      </div>
+      <div class="controles-cantidad">
+        <button onclick="cambiarCantidad('${item.claveVariante}', -1)">-</button>
+        <span>${item.cantidad}</span>
+        <button onclick="cambiarCantidad('${item.claveVariante}', 1)">+</button>
+      </div>
+    `;
+    itemsCarrito.appendChild(div);
+  }
+
+  contadorCarrito.textContent = totalUnidades;
+  totalCarrito.textContent = `$${totalPrecio.toLocaleString("es-AR")}`;
+}
+
+document.getElementById("btn-whatsapp").addEventListener("click", function () {
+  if (carrito.length === 0) {
+    alert("Tu carrito está vacío.");
+    return;
+  }
+
+  const nombreCliente = document.getElementById("cliente-nombre").value.trim();
+  const notaCliente = document.getElementById("cliente-nota").value.trim();
+
+  if (!nombreCliente) {
+    alert("Por favor ingresá tu nombre para enviar el pedido.");
+    return;
+  }
+
+  let mensaje = `Hola closet by katti (@katisoler_)! Quiero hacer este pedido:\n\n`;
+  let total = 0;
+
+  for (let i = 0; i < carrito.length; i++) {
+    const item = carrito[i];
+    const subtotal = item.precio * item.cantidad;
+    total += subtotal;
+    mensaje += `- ${item.cantidad}x ${item.nombre} (Color: ${item.color}, Talle: ${item.talle}) - $${subtotal.toLocaleString("es-AR")}\n`;
+  }
+
+  mensaje += `\n*Total: $${total.toLocaleString("es-AR")}*\n`;
+  mensaje += `*Cliente:* ${nombreCliente}\n`;
+  if (notaCliente) {
+    mensaje += `*Nota/Dirección:* ${notaCliente}\n`;
+  }
+  mensaje += `\n¿Cómo coordinamos el pago y la entrega?`;
+
+  const url = `https://wa.me/${TELEFONO_WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
+  window.open(url, "_blank");
+});
+
+document.getElementById("btn-abrir-carrito").onclick = () => panelCarrito.classList.remove("oculto");
+document.getElementById("cerrar-carrito").onclick = () => panelCarrito.classList.add("oculto");
+document.getElementById("cerrar-specs").onclick = () => modalSpecs.classList.add("oculto");
+
+mostrarProductos();
