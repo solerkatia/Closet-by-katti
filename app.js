@@ -7,10 +7,10 @@ const productos = [
     categoria: "Remeras",
     precio: 18000,
     imagenes: [
-      "assets/remera-compresora-1.jpg",
-      "assets/remera-compresora-2.jpg"
+      "assets/remerasCompresoras.webp",
+      "assets/compresorasTryOn.webp"
     ],
-    tablaTalles: "assets/tabla-remeras-compresoras.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Remera compresora de calce ajustado ideal para entrenar o armar looks urbanos.",
     colores: ["Blanco", "Negro", "Azul Oscuro", "Gris Melange", "Bordo", "Beige"],
     talles: ["1", "2"],
@@ -26,10 +26,9 @@ const productos = [
     categoria: "Sets",
     precio: 39000,
     imagenes: [
-      "assets/set-compresion-suplex-1.jpg",
-      "assets/set-compresion-suplex-2.jpg"
+      "assets/setCompresionSuplex.webp"
     ],
-    tablaTalles: "assets/tabla-set-compresion-suplex.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Conjunto de remera y short en suplex de compresión cómoda y flexible.",
     colores: ["Rojo", "Negro", "Lila", "Rosa Claro", "Marrón", "Amarillo Claro", "Celeste", "Azul"],
     talles: ["S/M", "L/XL"],
@@ -45,10 +44,13 @@ const productos = [
     categoria: "Sets",
     precio: 45000,
     imagenes: [
-      "assets/set-dupe-dfyne-1.jpg",
-      "assets/set-dupe-dfyne-2.jpg"
+      "assets/setDfyneAtras.webp",
+      "assets/setDfyneFrente.webp",
+      "assets/setDfyneS.webp",
+      "assets/setDfyneM.webp",
+      "assets/setDfyneL.webp"
     ],
-    tablaTalles: "assets/tabla-set-dupe-dfyne.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Conjunto deportivo estilo DFYNE con top y short de excelente sujeción y diseño.",
     colores: ["Azul", "Negro", "Gris", "Verde Manzana", "Violeta", "Marrón Claro"],
     talles: ["S", "M", "L"],
@@ -64,10 +66,10 @@ const productos = [
     categoria: "Sets",
     precio: 45000,
     imagenes: [
-      "assets/set-print-1.jpg",
-      "assets/set-print-2.jpg"
+      "assets/setPrint.mp4",
+      "assets/setPrintTryOn.webp"
     ],
-    tablaTalles: "assets/tabla-set-print.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Conjunto estampado de top y short con un calce súper favorecedor.",
     colores: ["Blanco", "Rosa", "Chocolate", "Gris Oscuro", "Azul Oscuro"],
     talles: ["S", "M", "L"],
@@ -83,10 +85,9 @@ const productos = [
     categoria: "Catsuits",
     precio: 27000,
     imagenes: [
-      "assets/catsuit-suplex-sin-frunce-1.jpg",
-      "assets/catsuit-suplex-sin-frunce-2.jpg"
+      "assets/catsuitSuplexSinFrunce.webp"
     ],
-    tablaTalles: "assets/tabla-catsuit-suplex-sin-frunce.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Catsuit en suplex liso sin frunce, de línea limpia y adaptable al cuerpo.",
     colores: ["Celeste", "Azul", "Petróleo", "Negro", "Gris", "Rosa", "Violeta"],
     talles: ["S", "M", "L"],
@@ -102,9 +103,10 @@ const productos = [
     categoria: "Catsuits",
     precio: 27000,
     imagenes: [
-      "assets/catsuit-acanalado-con-frunce-1.jpg"
+      "assets/catsuitAcanaladoFrente.webp",
+      "assets/catsuitAcanaladoAtras.webp"
     ],
-    tablaTalles: "assets/tabla-catsuit-acanalado.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Catsuit de textura acanalada con detalle de frunce para realzar la silueta.",
     colores: ["Negro con Blanco"],
     talles: ["S", "M", "L"],
@@ -120,10 +122,12 @@ const productos = [
     categoria: "Shorts",
     precio: 18000,
     imagenes: [
-      "assets/short-batik-push-up-1.jpg",
-      "assets/short-batik-push-up-2.jpg"
+      "assets/shortBatikPushUp.webp",
+      "assets/shortBatikPushUpS.webp",
+      "assets/shortBatikPushUpM.webp",
+      "assets/shortBatikPushUpL.webp"
     ],
-    tablaTalles: "assets/tabla-short-batik.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short estampado batik con efecto push up para entrenar o usar a diario.",
     colores: [
       "Celeste con Azul",
@@ -146,9 +150,11 @@ const productos = [
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-corazon-morley-1.jpg"
+      "assets/shortCorazonMorley.webp",
+      "assets/shortCorazonMorleyColores.webp",
+
     ],
-    tablaTalles: "assets/tabla-short-corazon-morley.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short en tela morley con corte corazón y calce cómodo sin push up.",
     colores: ["Chocolate", "Petróleo", "Borgoña", "Negro"],
     talles: ["1", "2", "3", "4"],
@@ -164,9 +170,11 @@ const productos = [
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-cintura-cruzada-vivo-1.jpg"
+      "assets/shortCinturaCruzadaVivo.webp",
+      "assets/shortCinturaCruzadaVivoColores.webp",
+
     ],
-    tablaTalles: "assets/tabla-short-cintura-cruzada-vivo.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short con cintura cruzada y detalle de vivo, sin push up.",
     colores: [
       "Celeste",
@@ -188,20 +196,23 @@ const productos = [
   },
   {
     id: 10,
-    nombre: "Short Acanalada sin Push Up",
-    categoria: "Shorts",
-    precio: 20000,
+    nombre: "Set Doble Top + Short",
+    categoria: "Sets",
+    precio: 33000,
     imagenes: [
-      "assets/short-acanalada-sin-push-up-1.jpg"
+      "assets/setDobleTop.webp",
+      "assets/setDobleTop2.webp",
+      "assets/setDobleTop1.webp",
+
     ],
-    tablaTalles: "assets/tabla-short-acanalada.jpg",
-    descripcion: "Short de tejido acanalado suave y elástico, sin push up.",
-    colores: ["Verde Oscuro", "Gris", "Negro", "Petróleo", "Lila", "Rosa"],
-    talles: ["S/M", "M/L"],
+    tablaTalles: "assets/tablaTalles.webp",
+    descripcion: "Set que incluye un top y un short, ambos de tejido suave y elástico, sin push up.",
+    colores: ["Verde Claro", "Gris", "Negro", "Celeste", "Marron", "Rosa"],
+    talles: ["S/M", "L/XL"],
     especificaciones: [
-      "Textura: Acanalada",
+      "Textura: Nylon",
       "Efecto: Sin push up",
-      "Talles disponibles: S/M y M/L"
+      "Talles disponibles: S/M y L/XL"
     ]
   },
   {
@@ -210,9 +221,11 @@ const productos = [
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-seamless-push-up-1.jpg"
+      "assets/shortSeamlessPushUp.webp",
+      "assets/shortSeamlessPushUpColores.webp",
+
     ],
-    tablaTalles: "assets/tabla-short-seamless.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short seamless sin costuras marcadas y con efecto push up.",
     colores: ["Azul", "Petróleo", "Negro", "Gris", "Lila", "Chocolate", "Verde Manzana"],
     talles: ["S", "M", "L"],
@@ -228,9 +241,11 @@ const productos = [
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-negro-push-up-morley-1.jpg"
+      "assets/shortNegroPushUpMorley.webp",
+      "assets/shortNegroPushUpMorleyAtras.webp",
+
     ],
-    tablaTalles: "assets/tabla-short-negro-push-up-morley.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short negro en morley con efecto push up, un infaltable del placard.",
     colores: ["Negro"],
     talles: ["S", "M", "L"],
@@ -246,9 +261,11 @@ const productos = [
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-negro-cintura-cruzada-1.jpg"
+      "assets/shortNegroCinturaCruzada.webp",
+      "assets/shortNegroCinturaCruzadaAtras.webp",
+
     ],
-    tablaTalles: "assets/tabla-short-negro-cintura-cruzada.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short negro clásico con cintura cruzada para mayor comodidad y ajuste.",
     colores: ["Negro"],
     talles: ["S", "M", "L"],
@@ -264,9 +281,9 @@ const productos = [
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-lineas-push-up-1.jpg"
+      "assets/shortLineasConPushUp.webp"
     ],
-    tablaTalles: "assets/tabla-short-lineas.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short negro con detalle de líneas y efecto push up.",
     colores: ["Negro"],
     talles: ["S", "M", "L"],
@@ -278,13 +295,15 @@ const productos = [
   },
   {
     id: 15,
-    nombre: "Short con Vivis sin Push Up",
+    nombre: "Short con Vivos sin Push Up",
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-vivis-sin-push-up-1.jpg"
+      "assets/shortVivosSinPushUp.webp",
+      "assets/shortVivosSinPushUpColores.webp",
+
     ],
-    tablaTalles: "assets/tabla-short-vivis.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short con detalle de vivis contrastantes y calce sin push up.",
     colores: ["Rosa Oscuro", "Negro", "Rojo", "Azul Oscuro", "Rosa Claro", "Azul", "Gris"],
     talles: ["S", "M", "L"],
@@ -300,9 +319,9 @@ const productos = [
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-suplex-sin-push-up-1.jpg"
+      "assets/shortSuplexSinPushUp.webp"
     ],
-    tablaTalles: "assets/tabla-short-suplex-sin-push-up.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short en suplex de gran adaptabilidad y comodidad, sin push up.",
     colores: [
       "Petróleo",
@@ -327,9 +346,10 @@ const productos = [
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-suplex-corte-corazon-1.jpg"
+      "assets/shortSuplexCorteCorazon.webp",
+      "assets/shortSuplexCorteCorazon2.webp"
     ],
-    tablaTalles: "assets/tabla-short-suplex-corazon.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short en suplex con corte corazón para un entalle distinto y femenino.",
     colores: ["Blanco", "Azul Oscuro"],
     talles: ["S", "M", "L"],
@@ -341,15 +361,17 @@ const productos = [
   },
   {
     id: 18,
-    nombre: "Short Suplex sin Frunce",
+    nombre: "Short Suplex Cintura Cruzada",
     categoria: "Shorts",
     precio: 19000,
     imagenes: [
-      "assets/short-suplex-sin-frunce-1.jpg"
+      "assets/shortSuplexCinturaCruzada.webp",
+      "assets/shortSuplexCinturaCruzadaColores.webp",
+
     ],
-    tablaTalles: "assets/tabla-short-suplex-sin-frunce.jpg",
-    descripcion: "Short en suplex clásico sin frunce, ideal para movimiento libre.",
-    colores: ["Violeta", "Rojo", "Negro", "Azul", "Celeste", "Verde"],
+    tablaTalles: "assets/tablaTalles.webp",
+    descripcion: "Short en suplex clásico cintura cruzada, ideal para movimiento libre.",
+    colores: ["Gris","Negro", "Azul", "Celeste"],
     talles: ["S", "M", "L", "L/XL"],
     especificaciones: [
       "Tela: Suplex",
@@ -365,7 +387,7 @@ const productos = [
     imagenes: [
       "assets/short-calza-corta-suplex-1.jpg"
     ],
-    tablaTalles: "assets/tabla-short-calza-corta.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short con calza corta integrada en suplex para mayor seguridad al moverte.",
     colores: ["Blanco", "Azul Oscuro", "Violeta", "Negro", "Chocolate"],
     talles: ["S", "M", "L"],
@@ -383,7 +405,7 @@ const productos = [
     imagenes: [
       "assets/biker-suplex-sin-frunce-1.jpg"
     ],
-    tablaTalles: "assets/tabla-biker-suplex.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Biker en suplex sin frunce, versátil para entrenar o combinar con remeras oversize.",
     colores: ["Gris", "Violeta", "Verde", "Negro", "Crema"],
     talles: ["S", "M", "L"],
@@ -401,7 +423,7 @@ const productos = [
     imagenes: [
       "assets/capri-suplex-alo-1.jpg"
     ],
-    tablaTalles: "assets/tabla-capri-suplex-alo.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Calza capri en suplex estilo Alo, cómoda y estilizada para el día a día.",
     colores: ["Azul Marino", "Gris Oscuro", "Celeste", "Rosado", "Marrón Claro", "Verde Claro"],
     talles: ["S/M", "L/XL"],
@@ -419,7 +441,7 @@ const productos = [
     imagenes: [
       "assets/pollera-short-tableada-1.jpg"
     ],
-    tablaTalles: "assets/tabla-pollera-short-tableada.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Pollera short tableada en suplex, fresca y con short interior para mayor comodidad.",
     colores: ["Azul", "Blanco"],
     talles: ["XS", "S", "M", "L", "XL"],
@@ -437,7 +459,7 @@ const productos = [
     imagenes: [
       "assets/pollera-short-suplex-1.jpg"
     ],
-    tablaTalles: "assets/tabla-pollera-short-suplex.jpg",
+    tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Pollera short en suplex con calce práctico y femenino.",
     colores: ["Negro", "Rojo", "Azul Petróleo", "Gris Oscuro", "Rosa"],
     talles: ["S/M", "L/XL"],
@@ -448,8 +470,8 @@ const productos = [
     ]
   }
 ];
-
 let carrito = [];
+let observadorVideos = null;
 
 const contenedorProductos = document.getElementById("lista-productos");
 const contadorCarrito = document.getElementById("contador-carrito");
@@ -457,6 +479,67 @@ const itemsCarrito = document.getElementById("items-carrito");
 const totalCarrito = document.getElementById("total-carrito");
 const panelCarrito = document.getElementById("panel-carrito");
 const modalSpecs = document.getElementById("modal-specs");
+
+function esVideo(ruta) {
+  return /\.(mp4|webm|ogg)(\?.*)?$/i.test(ruta);
+}
+
+function configurarAutoplayVideos() {
+  if (observadorVideos) {
+    observadorVideos.disconnect();
+  }
+
+  observadorVideos = new IntersectionObserver(
+    (entradas) => {
+      for (let i = 0; i < entradas.length; i++) {
+        const entrada = entradas[i];
+        const video = entrada.target;
+        if (video.tagName !== "VIDEO") continue;
+
+        if (entrada.isIntersecting) {
+          video.muted = true;
+          video.loop = true;
+          video.play().catch(() => {});
+        } else {
+          video.pause();
+        }
+      }
+    },
+    { threshold: 0.45 }
+  );
+
+  const videos = document.querySelectorAll(".card-media video");
+  for (let i = 0; i < videos.length; i++) {
+    observadorVideos.observe(videos[i]);
+  }
+}
+
+function renderMediaElemento(ruta, alt, idAttr, indice, idProd) {
+  if (esVideo(ruta)) {
+    return `
+      <video
+        id="${idAttr}"
+        data-index="${indice}"
+        src="${ruta}"
+        muted
+        loop
+        playsinline
+        controls
+        preload="metadata"
+      ></video>
+    `;
+  }
+
+  return `
+    <img
+      id="${idAttr}"
+      data-index="${indice}"
+      src="${ruta}"
+      alt="${alt}"
+      onclick="verEspecificaciones(${idProd})"
+    />
+  `;
+}
 
 function buscarProductoPorId(id) {
   for (let i = 0; i < productos.length; i++) {
@@ -486,17 +569,34 @@ function cambiarFotoCard(id, direccion) {
   const prod = buscarProductoPorId(id);
   if (!prod || prod.imagenes.length <= 1) return;
 
-  const imgEl = document.getElementById(`card-img-${id}`);
+  const actualEl = document.getElementById(`card-media-item-${id}`);
   const contadorEl = document.getElementById(`card-count-${id}`);
-  let indiceActual = parseInt(imgEl.dataset.index || "0", 10);
+  if (!actualEl) return;
 
-  indiceActual = (indiceActual + direccion + prod.imagenes.length) % prod.imagenes.length;
-  imgEl.src = prod.imagenes[indiceActual];
-  imgEl.dataset.index = indiceActual;
+  const indiceAnterior = parseInt(actualEl.dataset.index || "0", 10);
+  const nuevoIndice =
+    (indiceAnterior + direccion + prod.imagenes.length) % prod.imagenes.length;
+
+  const nuevaRuta = prod.imagenes[nuevoIndice];
+  const nuevoHtml = renderMediaElemento(
+    nuevaRuta,
+    prod.nombre,
+    `card-media-item-${id}`,
+    nuevoIndice,
+    prod.id
+  );
+
+  const temp = document.createElement("div");
+  temp.innerHTML = nuevoHtml.trim();
+  const nuevoEl = temp.firstElementChild;
+
+  actualEl.replaceWith(nuevoEl);
 
   if (contadorEl) {
-    contadorEl.textContent = `${indiceActual + 1}/${prod.imagenes.length}`;
+    contadorEl.textContent = `${nuevoIndice + 1}/${prod.imagenes.length}`;
   }
+
+  configurarAutoplayVideos();
 }
 
 function mostrarProductos() {
@@ -504,13 +604,13 @@ function mostrarProductos() {
 
   for (let i = 0; i < productos.length; i++) {
     const prod = productos[i];
-    const fotoPrincipal = prod.imagenes[0];
+    const mediaPrincipal = prod.imagenes[0];
     const tieneVarias = prod.imagenes.length > 1;
 
     const controlesGaleria = tieneVarias
       ? `
-        <button type="button" class="btn-foto-nav btn-foto-prev" onclick="cambiarFotoCard(${prod.id}, -1)" aria-label="Foto anterior">&#10094;</button>
-        <button type="button" class="btn-foto-nav btn-foto-next" onclick="cambiarFotoCard(${prod.id}, 1)" aria-label="Foto siguiente">&#10095;</button>
+        <button type="button" class="btn-foto-nav btn-foto-prev" onclick="cambiarFotoCard(${prod.id}, -1)" aria-label="Anterior">&#10094;</button>
+        <button type="button" class="btn-foto-nav btn-foto-next" onclick="cambiarFotoCard(${prod.id}, 1)" aria-label="Siguiente">&#10095;</button>
         <span id="card-count-${prod.id}" class="indicador-fotos">1/${prod.imagenes.length}</span>
       `
       : "";
@@ -538,14 +638,8 @@ function mostrarProductos() {
     card.className = "card";
     card.innerHTML = `
       <div>
-        <div class="card-media">
-          <img
-            id="card-img-${prod.id}"
-            data-index="0"
-            src="${fotoPrincipal}"
-            alt="${prod.nombre}"
-            onclick="verEspecificaciones(${prod.id})"
-          />
+        <div id="card-media-${prod.id}" class="card-media">
+          ${renderMediaElemento(mediaPrincipal, prod.nombre, `card-media-item-${prod.id}`, 0, prod.id)}
           ${controlesGaleria}
         </div>
         <h3>${prod.nombre}</h3>
@@ -559,6 +653,8 @@ function mostrarProductos() {
     `;
     contenedorProductos.appendChild(card);
   }
+
+  configurarAutoplayVideos();
 }
 
 function verEspecificaciones(id) {
