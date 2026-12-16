@@ -1,11 +1,12 @@
 const TELEFONO_WHATSAPP = "5491132045958";
+const DESCUENTO_LANZAMIENTO = 0.10;
 
 const productos = [
   {
     id: 1,
     nombre: "Remeras Compresoras",
     categoria: "Remeras",
-    precio: 18000,
+    precio: 16500,
     imagenes: [
       "assets/remerasCompresoras.webp",
       "assets/compresorasTryOn.webp"
@@ -609,14 +610,25 @@ function cambiarFotoCard(id, direccion) {
 
   configurarAutoplayVideos();
 }
+function calcularPrecioConDescuento(precioBase) {
+  return Math.round(precioBase * (1 - DESCUENTO_LANZAMIENTO));
+}
 
-function mostrarProductos() {
+function formatearPrecio(valor) {
+  return `$${valor.toLocaleString("es-AR")}`;
+}function mostrarProductos() {
   contenedorProductos.innerHTML = "";
 
   for (let i = 0; i < productos.length; i++) {
     const prod = productos[i];
     const mediaPrincipal = prod.imagenes[0];
     const tieneVarias = prod.imagenes.length > 1;
+    const precioFinal = calcularPrecioConDescuento(prod.precio);
+
+    const htmlPrecio =
+      typeof DESCUENTO_LANZAMIENTO !== "undefined" && DESCUENTO_LANZAMIENTO > 0
+        ? `<p class="precio"><span class="precio-original">${formatearPrecio(prod.precio)}</span>${formatearPrecio(precioFinal)}</p>`
+        : `<p class="precio">${formatearPrecio(prod.precio)}</p>`;
 
     const controlesGaleria = tieneVarias
       ? `
@@ -654,7 +666,7 @@ function mostrarProductos() {
           ${controlesGaleria}
         </div>
         <h3>${prod.nombre}</h3>
-        <p class="precio">$${prod.precio.toLocaleString("es-AR")}</p>
+        ${htmlPrecio}
         ${bloqueTablaTalles}
       </div>
       <div class="card-acciones">
@@ -700,8 +712,16 @@ function verEspecificaciones(id) {
     }
   }
 
+  const tieneDescuento =
+    typeof DESCUENTO_LANZAMIENTO !== "undefined" && DESCUENTO_LANZAMIENTO > 0;
+  const precioFinal = tieneDescuento
+    ? calcularPrecioConDescuento(productoEncontrado.precio)
+    : productoEncontrado.precio;
+
   document.getElementById("spec-nombre").textContent = productoEncontrado.nombre;
-  document.getElementById("spec-precio").textContent = `$${productoEncontrado.precio.toLocaleString("es-AR")}`;
+  document.getElementById("spec-precio").innerHTML = tieneDescuento
+    ? `<span class="precio-original">${formatearPrecio(productoEncontrado.precio)}</span>${formatearPrecio(precioFinal)}`
+    : formatearPrecio(productoEncontrado.precio);
   document.getElementById("spec-descripcion").textContent = productoEncontrado.descripcion;
 
   const lista = document.getElementById("spec-lista");
