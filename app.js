@@ -372,11 +372,11 @@ const productos = [
     tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short en suplex clásico cintura cruzada, ideal para movimiento libre.",
     colores: ["Gris","Negro", "Azul", "Celeste"],
-    talles: ["S", "M", "L", "L/XL"],
+    talles: ["S", "M", "L"],
     especificaciones: [
       "Tela: Suplex",
-      "Detalle: Sin frunce",
-      "Talles disponibles: S, M, L y L/XL"
+      "Detalle: Cintura cruzada",
+      "Talles disponibles: S, M y L"
     ]
   },
   {
@@ -385,7 +385,11 @@ const productos = [
     categoria: "Shorts",
     precio: 20000,
     imagenes: [
-      "assets/short-calza-corta-suplex-1.jpg"
+      "assets/shortConCalzaSuplex2.webp",
+      "assets/shortConCalzaSuplex3.webp",
+      "assets/shortConCalzaSuplex4.webp",
+      "assets/shortConCalzaSuplex5.webp",
+
     ],
     tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Short con calza corta integrada en suplex para mayor seguridad al moverte.",
@@ -399,19 +403,21 @@ const productos = [
   },
   {
     id: 20,
-    nombre: "Biker Suplex sin Frunce",
-    categoria: "Bikers",
-    precio: 22000,
+    nombre: "Set  Suplex Pollera + Top",
+    categoria: "Sets",
+    precio: 40000,
     imagenes: [
-      "assets/biker-suplex-sin-frunce-1.jpg"
+      "assets/setPollerayTop.webp",
+      "assets/setPollerayTop2.webp",
+
     ],
     tablaTalles: "assets/tablaTalles.webp",
-    descripcion: "Biker en suplex sin frunce, versátil para entrenar o combinar con remeras oversize.",
-    colores: ["Gris", "Violeta", "Verde", "Negro", "Crema"],
+    descripcion: "Set  Suplex Pollera + Top",
+    colores: ["Beige", "Azul", "Negro"],
     talles: ["S", "M", "L"],
     especificaciones: [
-      "Prenda: Biker",
-      "Tela: Suplex sin frunce",
+      "Prenda: Pollera y top",
+      "Tela: Suplex",
       "Talles disponibles: S, M y L"
     ]
   },
@@ -421,7 +427,9 @@ const productos = [
     categoria: "Capris",
     precio: 27000,
     imagenes: [
-      "assets/capri-suplex-alo-1.jpg"
+      "assets/capriAlo.webp",
+      "assets/capriAlo2.webp",
+      
     ],
     tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Calza capri en suplex estilo Alo, cómoda y estilizada para el día a día.",
@@ -435,20 +443,22 @@ const productos = [
   },
   {
     id: 22,
-    nombre: "Pollera Short Suplex Tableada",
-    categoria: "Polleras Short",
-    precio: 28000,
+    nombre: "Set Halter Top + Short",
+    categoria: "Sets",
+    precio: 29000,
     imagenes: [
-      "assets/pollera-short-tableada-1.jpg"
+      "assets/setHalter1.webp",
+      "assets/setHalter.webp",
+
     ],
     tablaTalles: "assets/tablaTalles.webp",
-    descripcion: "Pollera short tableada en suplex, fresca y con short interior para mayor comodidad.",
-    colores: ["Azul", "Blanco"],
-    talles: ["XS", "S", "M", "L", "XL"],
+    descripcion: "Set Halter Top + Short en morley, fresca, suave, cómoda y transpirable.",
+    colores: ["Rojo", "Celeste", "Violeta", "Gris"],
+    talles: [ "S", "M", "L"],
     especificaciones: [
       "Diseño: Tableada con short interno",
       "Tela: Suplex",
-      "Talles disponibles: desde XS hasta XL"
+      "Talles disponibles: desde S hasta L"
     ]
   },
   {
@@ -457,7 +467,8 @@ const productos = [
     categoria: "Polleras Short",
     precio: 24000,
     imagenes: [
-      "assets/pollera-short-suplex-1.jpg"
+      "assets/polleraShortSuplex.webp",
+      "assets/polleraShortSuplexColores.webp"
     ],
     tablaTalles: "assets/tablaTalles.webp",
     descripcion: "Pollera short en suplex con calce práctico y femenino.",
